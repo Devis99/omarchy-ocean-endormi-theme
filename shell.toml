@@ -1,0 +1,144 @@
+# Ocean Endormi shell: a dark hall, lit by tanks and jellyfish.
+
+[bar]
+background       = "#17132a"
+background-alpha = 1.0
+text             = "#c3dcec"
+active           = "#baa0ff"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(baa0ff)"
+active-border-foreground = "rgb(baa0ff)"
+
+[controls]
+normal-color        = "#c3dcec"
+normal-fill-alpha   = 0.04
+normal-border       = "#8681b0"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "#e6f4ff"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#51d8f0"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+
+focus-color        = "#e6f4ff"
+focus-fill-alpha   = 0.08
+focus-border       = "#baa0ff"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#e6f4ff"
+selected-fill-alpha   = 0.16
+selected-border       = "#51d8f0"
+selected-border-width = 1
+selected-border-alpha = 0.9
+
+pressed-color        = "#baa0ff"
+pressed-fill-alpha   = 0.18
+selection-color      = "#bbcaff"
+selection-fill-alpha = 0.16
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#110e21"
+background-alpha = 1.0
+text             = "#c3dcec"
+border           = "#8681b0"
+border-alpha     = 0.55
+border-width     = 1
+
+[tooltip]
+background       = "#110e21"
+background-alpha = 0.97
+text             = "#c3dcec"
+border           = "#8681b0"
+border-alpha     = 0.55
+border-width     = 1
+
+[notifications]
+background       = "#110e21"
+background-alpha = 1.0
+text             = "#c3dcec"
+border           = "#8681b0"
+border-alpha     = 0.55
+border-width     = 1
+countdown        = "#51d8f0"
+
+[launcher]
+background                = "#110e21"
+background-alpha          = 1.0
+text                      = "#c3dcec"
+border                    = "#8681b0"
+border-alpha              = 0.55
+border-width              = 1
+scrim                     = "#0b0918"
+scrim-alpha               = 0.66
+selected-background       = "#bbcaff"
+selected-background-alpha = 0.16
+selected-text             = "#e6f4ff"
+selected-border           = "#51d8f0"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 2 0"
+
+[menu]
+background                = "#110e21"
+background-alpha          = 1.0
+text                      = "#c3dcec"
+border                    = "#8681b0"
+border-alpha              = 0.55
+border-width              = 1
+scrim                     = "#0b0918"
+scrim-alpha               = 0.66
+selected-background       = "#bbcaff"
+selected-background-alpha = 0.16
+selected-text             = "#e6f4ff"
+selected-border           = "#51d8f0"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 2 0"
+
+[polkit]
+background       = "#110e21"
+background-alpha = 1.0
+text             = "#c3dcec"
+text-error       = "#ff6a84"
+border           = "#8681b0"
+border-error     = "#ff6a84"
+border-alpha     = 0.55
+border-width     = 1
+scrim            = "#0b0918"
+scrim-alpha      = 0.66
+accent           = "#baa0ff"
+
+[lock]
+background       = "#110e21"
+background-alpha = 0.88
+text             = "#c3dcec"
+placeholder      = "#8681b0"
+text-error       = "#ff6a84"
+border           = "#8681b0"
+border-active    = "#baa0ff"
+border-error     = "#ff6a84"
+border-alpha     = 0.82
+border-width     = 1
+selection        = "#3b3066"
+selection-alpha  = 0.82
+
+[image-picker]
+scrim                   = "#0b0918"
+scrim-alpha             = 0.58
+text                    = "#c3dcec"
+selected-border         = "#baa0ff"
+selected-border-alpha   = 0.92
+unselected-border       = "#8681b0"
+unselected-border-alpha = 0.48

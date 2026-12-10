@@ -1,0 +1,9 @@
+# cliamp theme - Ocean Endormi
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#baa0ff"     # jellyfish and iron flowers: active item and focus
+bright_fg = "#e6f4ff"  # bright water-lit text and time
+fg = "#8681b0"         # muted tile lines and secondary text
+green = "#2fe0dc"      # lit water: spectrum lows
+yellow = "#51d8f0"     # pale tank light: spectrum mids and warnings
+red = "#ff6a84"         # coral: spectrum peaks and errors

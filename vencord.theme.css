@@ -1,0 +1,63 @@
+/**
+ * @name Ocean Endormi
+ * @description Midnight for Discord in Ocean Endormi colours.
+ * @author Devis99
+ * @version 1.0.0
+ * @source https://github.com/refact0r/midnight-discord
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+body {
+    --font: "JetBrainsMono Nerd Font";
+    --code-font: "JetBrainsMono Nerd Font";
+}
+
+:root {
+    --colors: on;
+    --text-0: #0b0918;
+    --text-1: #e6f4ff;
+    --text-2: #b3cbde;
+    --text-3: #c3dcec;
+    --text-4: #b3cbde;
+    --text-5: #b3cbde;
+    --bg-1: color-mix(in srgb, #17132a, #c3dcec 18%);
+    --bg-2: color-mix(in srgb, #17132a, #c3dcec 10%);
+    --bg-3: #110e21;
+    --bg-4: #17132a;
+    --hover: color-mix(in srgb, #c3dcec 8%, transparent);
+    --active: color-mix(in srgb, #bbcaff 14%, transparent);
+    --active-2: color-mix(in srgb, #bbcaff 20%, transparent);
+    --message-hover: color-mix(in srgb, #c3dcec 4%, transparent);
+    --accent-new: #baa0ff;
+    --accent-1: #2fe0dc;
+    --accent-2: #baa0ff;
+    --accent-3: #baa0ff;
+    --accent-4: color-mix(in srgb, #baa0ff, #0b0918 12%);
+    --accent-5: color-mix(in srgb, #baa0ff, #0b0918 24%);
+    --red-1: #ff909f;
+    --red-2: #ff6a84;
+    --red-3: #ff6a84;
+    --red-4: color-mix(in srgb, #ff6a84, #0b0918 12%);
+    --red-5: color-mix(in srgb, #ff6a84, #0b0918 24%);
+    --green-1: #92f0ee;
+    --green-2: #2fe0dc;
+    --green-3: #2fe0dc;
+    --green-4: color-mix(in srgb, #2fe0dc, #0b0918 12%);
+    --green-5: color-mix(in srgb, #2fe0dc, #0b0918 24%);
+    --blue-1: #d5dfff;
+    --blue-2: #bbcaff;
+    --blue-3: #bbcaff;
+    --blue-4: color-mix(in srgb, #bbcaff, #0b0918 14%);
+    --blue-5: color-mix(in srgb, #bbcaff, #0b0918 26%);
+    --yellow-1: #7be9ff;
+    --yellow-2: #51d8f0;
+    --yellow-3: #51d8f0;
+    --yellow-4: color-mix(in srgb, #51d8f0, #0b0918 12%);
+    --yellow-5: color-mix(in srgb, #51d8f0, #0b0918 24%);
+    --purple-1: #c8abf0;
+    --purple-2: #b08fdc;
+    --purple-3: #9181d6;
+    --purple-4: color-mix(in srgb, #b08fdc, #0b0918 12%);
+    --purple-5: color-mix(in srgb, #9181d6, #0b0918 24%);
+}

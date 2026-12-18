@@ -59,4 +59,4 @@ The wallpapers were painted for this theme with GPT Image via Codex from origina
 
 ---
 
-<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="backgrounds/SOURCES.md">backgrounds/SOURCES.md</a> · MIT License</sub>
+<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="SOURCES.md">SOURCES.md</a> · MIT License</sub>

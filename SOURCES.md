@@ -13,4 +13,4 @@ For the moving walls the rooms were painted empty and the animals were painted s
 | 05-tunnel.webp | A glass tunnel under the water with a ray overhead. | Still |
 | 06-pool.webp | An indoor pool with a manta among palms, from a balcony. | Still |
 
-The stills are 3840x2160 lossless WebP. Loops are in `loops/`, silent, 2560x1440 at 24 frames per second, H.265.
+The stills are 3840x2160 WebP. Loops are in `backgrounds/loops/`, silent, 2560x1440 at 24 frames per second, H.265.

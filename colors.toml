@@ -1,7 +1,7 @@
 # Ocean Endormi - Omarchy theme palette
 mode = "dark"
 
-# based on glacial-tidepool from Lumaire, retuned to the aquarium walls
+# tuned to the aquarium walls
 
 accent               = "#baa0ff"
 selection            = "#3b3066"

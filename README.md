@@ -1,5 +1,7 @@
 <h1 align="center">Ocean Endormi</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/ocean-endormi"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>The sleeping ocean: a grand old aquarium after closing time.</b><br>The lights are off, the tanks are still lit, and everything in the water is still moving.</p>
 
 ![Ocean Endormi Omarchy theme preview](preview.png)
